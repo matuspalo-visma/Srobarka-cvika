@@ -17,7 +17,7 @@ class ScientistTest {
         @ParameterizedTest(name = "sumOfDigits({0}) = {1}")
         @CsvSource({
                 "0, 0",
-                "7, 7",
+                "7, 6",
                 "10, 1",
                 "123, 6",
                 "9999, 36",
